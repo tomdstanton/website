@@ -73,10 +73,6 @@ tags:
 {tags_yaml}
 ---
 
-Write your opening summary paragraph here. It will appear as the preview card on the home page.
-
-<!-- more -->
-
 ## Introduction
 
 Start writing your post here!

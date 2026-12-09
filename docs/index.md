@@ -44,11 +44,11 @@ hide:
     </div>
     <div class="swiss-dossier-row">
       <span class="swiss-dossier-key">Domains</span>
-      <span class="swiss-dossier-val">Surface Polysaccharides · AMR · Genomic Epidemiology</span>
+      <span class="swiss-dossier-val">Natural products · AMR · Genomic Epidemiology</span>
     </div>
     <div class="swiss-dossier-row">
       <span class="swiss-dossier-key">Toolchain</span>
-      <span class="swiss-dossier-val"><code>Python</code> <code>Rust</code> <code>Polars</code> <code>R</code></span>
+      <span class="swiss-dossier-val"><code>Python</code> <code>Rust</code> <code>HTML</code> <code>R</code></span>
     </div>
   </aside>
 </section>

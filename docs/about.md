@@ -7,8 +7,6 @@ description: Tom Stanton — Research Fellow in Microbial Bioinformatics at Mona
 
 I am a **Research Fellow in Microbial Bioinformatics** in the [Wyres Lab](https://wyreslab.com) at Monash University in Melbourne, Australia. Trained originally as a wet-lab molecular microbiologist at the **UK Health Security Agency (UKHSA)** before completing my PhD at the **University of Edinburgh**, my work sits at the intersection of bacterial genetics, evolutionary epidemiology, and systems programming.
 
-For the longer narrative from coastal England and clinical reference laboratories to computational biology, read [How I got to where I am now](posts/journey.md).
-
 ## Research & Engineering Focus
 
 <div class="swiss-focus-grid">
@@ -37,7 +35,7 @@ For the longer narrative from coastal England and clinical reference laboratorie
 ## Technical Stack
 
 **Languages & Runtime**
-:   `Python` · `Rust` · `R` · `POSIX Shell` · `SQL`
+:   `Python` · `Rust` · `R` · `POSIX Shell` · `HTML`
 
 **Data & Scientific Computing**
 :   `Polars` · `PyO3` · `NumPy` · `SciPy` · `scikit-learn` · `PyTorch` · `Biopython`

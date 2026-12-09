@@ -16,6 +16,9 @@ extra_javascript = [
   "javascripts/mathjax.js",
   "https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js",
 ]
+exclude_docs = """
+drafts/
+"""
 
 [project.theme]
 custom_dir = "overrides"
@@ -155,7 +158,7 @@ strict = false
 exclude = ["index.md", "bib.md", "tags.md", "projects/index.md"]
 
 [project.plugins.llmstxt]
-markdown_description = "Microbial bioinformatics, pathogen genomics, and open-source Rust/Python research software by Dr. Tom Stanton (Monash University)."
+markdown_description = "Microbial bioinformatics, pathogen genomics, and open-source research software by Dr. Tom Stanton."
 full_output = "llms-full.txt"
 
 [project.plugins.llmstxt.sections]
@@ -196,6 +199,7 @@ md_in_html = {}
 toc = { permalink = true, title = "Contents" }
 "pymdownx.arithmatex" = { generic = true }
 "pymdownx.betterem" = {}
+"pymdownx.blocks.caption" = {}
 "pymdownx.details" = {}
 "pymdownx.emoji" = { emoji_index = "zensical.extensions.emoji.twemoji", emoji_generator = "zensical.extensions.emoji.to_svg" }
 "pymdownx.highlight" = { anchor_linenums = true, line_spans = "__span", pygments_lang_class = true, auto_title = true }

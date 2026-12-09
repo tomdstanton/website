@@ -77,11 +77,13 @@
 .md-typeset .highlight,
 .md-typeset .admonition,
 .md-typeset details,
+.md-typeset .grid.cards > :is(ul, ol) > li,
+.md-typeset .grid > .card,
 .md-typeset table:not([class]),
 .md-tag,
 .md-nav__link,
 .md-tooltip,
-.md-tooltip2 {
+.md-tooltip2__inner {
   border-radius: 0 !important;
 }
 
@@ -1088,10 +1090,20 @@ body {
 
 /* --- CODE BLOCKS, ADMONITIONS, PREVIEWS, PROVENANCE & FOOTER --- */
 .md-tooltip,
-.md-tooltip2 {
+.md-tooltip2__inner {
   background: var(--swiss-bg) !important;
   color: var(--swiss-ink) !important;
   border: 1px solid var(--swiss-rule) !important;
+}
+
+.md-tooltip__inner,
+[role="dialog"] > .md-tooltip2__inner {
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.md-tooltip2::before {
+  display: none;
 }
 
 .md-source-file {
@@ -1111,10 +1123,48 @@ body {
   background: var(--md-code-bg-color);
 }
 
-.md-typeset .admonition,
-.md-typeset details {
+.md-typeset :is(.admonition, details, .admonition.admonition) {
   border: 1px solid var(--swiss-rule);
+}
+
+.md-typeset :is(.admonition, details).theme {
   border-left: 3px solid var(--swiss-accent);
+  background-color: color-mix(in srgb, var(--swiss-accent) 10%, transparent);
+}
+
+.md-typeset :is(.admonition, details).theme > :is(.admonition-title, summary)::before {
+  background-color: var(--swiss-accent);
+}
+
+.md-typeset :is(.admonition, details).theme > :is(.admonition-title, summary)::after {
+  color: var(--swiss-accent);
+}
+
+.md-typeset :is(.admonition, details).transparent,
+.md-typeset :is(.admonition, details).transparent > :is(.admonition-title, summary) {
+  background-color: transparent;
+}
+
+.md-typeset .grid.vertical {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.md-typeset .grid.horizontal {
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+
+.md-typeset .grid.cards > :is(ul, ol) > li,
+.md-typeset .grid > .card {
+  border: 1px solid var(--swiss-rule);
+  background: var(--swiss-bg);
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.md-typeset .grid.cards > :is(ul, ol) > li:is(:hover, :focus-within),
+.md-typeset .grid > .card:is(:hover, :focus-within) {
+  border-color: var(--swiss-rule);
   background: var(--swiss-bg-alt);
 }
 
@@ -1201,6 +1251,11 @@ body {
   .swiss-project-matrix,
   .md-content:not(.swiss-home-container) .swiss-project-matrix,
   .swiss-focus-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .md-typeset .grid.horizontal {
+    grid-auto-flow: row;
     grid-template-columns: minmax(0, 1fr);
   }
 }
